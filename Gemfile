@@ -13,7 +13,7 @@ gem "pundit", "2.5.2"
 # Soft deletes for ActiveRecord done right. [https://github.com/jhawthorn/discard]
 gem "discard", "2.0.0"
 # Agnostic pagination in plain ruby. It does it all. Better. [https://github.com/ddnexus/pagy]
-gem "pagy", "43.8.2"
+gem "pagy", "43.8.5"
 # Rails default GEMS
 gem "rails", "8.1.4.1"
 # Keep the YAML parser on the Ruby 3.4-compatible release line.
@@ -23,9 +23,9 @@ gem "propshaft", "1.3.2"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", "2.10.2"
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "8.0.3"
+gem "puma", "8.1.2"
 # Render presentation PDFs with Chromium, also outside the test environment.
-gem "selenium-webdriver", "4.52.0"
+gem "selenium-webdriver", "4.53.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails"
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
@@ -47,11 +47,11 @@ gem "solid_cable"
 gem "web-push", "3.1.0"
 
 # Reduces boot times through caching; required in config/boot.rb [https://github.com/Shopify/bootsnap]
-gem "bootsnap", "1.26.1", require: false
+gem "bootsnap", "1.26.2", require: false
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
 gem "kamal", "2.12.0", require: false
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
-gem "thruster", "0.1.27", require: false
+gem "thruster", "0.1.28", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 2.0"
 gem "ruby-vips", "~> 2.0"
